@@ -1,4 +1,4 @@
-# Librarian — RAG-Powered Semantic Search Engine
+# Context Aware Search Engine (RAG)
 
 Semantic search and Q&A over classic literature using Anthropic's Contextual Retrieval, hybrid search, and faithfulness evaluation.
 
